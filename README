@@ -1,0 +1,75 @@
+# Hotel Booking Demand – EDA and Feature Engineering
+
+## 1. Project Overview
+This project focuses on performing Exploratory Data Analysis (EDA) and Feature Engineering on the Hotel Booking Demand dataset. The aim is to understand booking patterns, customer behaviour, cancellations and hotel pricing.
+
+## 2. Dataset
+- **Dataset Name:** Hotel Booking Demand
+- **Source:** [Kaggle – Hotel Booking Demand](https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand)
+- **Original Records:** 119,390
+- **Original Columns:** 32
+
+## 3. Tools and Libraries Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+## 4. Data Cleaning
+The following data-cleaning steps were performed:
+- Removed unnecessary columns such as `company` and `arrival_date_week_number`.
+- Removed duplicate records.
+- Handled missing values in `children`, `country` and `agent`.
+- Checked data types and invalid numerical values.
+- Examined outliers in ADR.
+
+## 5. Exploratory Data Analysis (EDA)
+The following analyses and visualizations were performed:
+- Hotel type distribution
+- Booking cancellation analysis
+- ADR distribution
+- Customer type analysis
+- Market segment analysis
+- Meal preference analysis
+- Lead time distribution
+- Correlation heatmap
+
+## 6. Feature Engineering
+The following new features were created:
+1. `total_guests`
+2. `total_nights`
+3. `arrival_date`
+4. `arrival_weekday`
+5. `arrival_month_number`
+6. `is_family`
+7. `stay_type`
+8. `special_request_category`
+9. `lead_time_category`
+10. `arrival_quarter`
+11. `estimated_booking_value`
+
+## 7. Key Findings
+- City Hotels receive more bookings than Resort Hotels.
+- Most bookings are not cancelled.
+- Transient customers form the largest customer group.
+- Online Travel Agents contribute the highest number of bookings.
+- BB is the most commonly selected meal type.
+- City Hotels have a higher average ADR than Resort Hotels.
+
+## 8. Conclusion
+The analysis helped identify important patterns in hotel bookings, customer preferences, cancellation behaviour and pricing. Feature Engineering created additional variables that can help with further analysis and improve understanding of the dataset.
+
+## 9. Assumptions and Limitations
+- Missing agent values were replaced with 0.
+- Missing country values were replaced with "Unknown".
+- Missing children values were replaced with 0.
+- Outliers were identified but not automatically removed.
+- Estimated booking value is calculated using ADR and total nights; it may not represent actual revenue.
+
+## 10. Project Files
+- `hotel_bookings.csv` – Original dataset
+- `hotel_bookings_processed.csv` – Cleaned and feature-engineered dataset
+- `Hotel_Booking_EDA.ipynb` – Jupyter Notebook containing the code and analysis
+- `README.md` – Project documentation
